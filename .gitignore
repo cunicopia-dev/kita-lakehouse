@@ -1,0 +1,14 @@
+# Node/IDE artifacts, OS junk
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Env and secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+
+# SQL scratch
+*.bak
+*~
