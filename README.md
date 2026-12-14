@@ -81,3 +81,10 @@ Distilled from a production data platform that ran this architecture for
 multiple years: multi-GB raw holdings in object storage modeled down to
 tens of MB of serving tables, nightly ingestion, weekly universe rebuilds,
 sub-$5/mo infra. Domain specifics removed; the machinery kept.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+If you build on kita-lakehouse, keep the NOTICE with your copy.
+
+kita-lakehouse is part of [kita](https://github.com/cunicopia-dev/kita), a kit of small parts for building micro-SaaS.
